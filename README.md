@@ -3,7 +3,7 @@
 [![ci](https://github.com/MarkRakhmatov/testcppstaticlib/actions/workflows/ci.yml/badge.svg)](https://github.com/MarkRakhmatov/testcppstaticlib/actions/workflows/ci.yml)
 
 ## About testcppstaticlib
-
+Test docs publishing
 
 ### By default:
 * Warnings as errors
