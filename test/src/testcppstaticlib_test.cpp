@@ -1,6 +1,6 @@
 #include <boost/ut.hpp>
 
-#include <CppStaticLib/CppStaticLib.hpp>
+#include <testcppstaticlib/testcppstaticlib.hpp>
 #include <string>
 #include <iostream>
 #include <cstdlib>

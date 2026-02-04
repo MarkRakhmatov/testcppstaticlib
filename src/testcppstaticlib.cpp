@@ -1,5 +1,5 @@
 #include <string>
-#include "CppStaticLib/CppStaticLib.hpp"
+#include "testcppstaticlib/testcppstaticlib.hpp"
 
 
 namespace csl {
